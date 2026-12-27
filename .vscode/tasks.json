@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Simulasi CNN (Icarus)",
+      "type": "process",
+      "command": "cmd.exe",
+      "args": ["/c", "simulasi_icarus.bat"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Simulasi CNN (ModelSim)",
+      "type": "process",
+      "command": "cmd.exe",
+      "args": ["/c", "simulasi_modelsim.bat"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}

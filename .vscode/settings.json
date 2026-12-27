@@ -1,0 +1,7 @@
+{
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.executorMapByFileExtension": {
+    ".v": "& '$workspaceRoot\\simulasi_modelsim.bat' #"
+  }
+}

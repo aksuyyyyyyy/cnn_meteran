@@ -1,0 +1,165 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/aksam/Documents/tubes apsisdig/proyek/hasil
+vaksa_cnn_konstanta
+Z1 !s110 1798379264
+!i10b 1
+!s100 ^CzH3lO;BSgjM;C<[;@6H1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I<zjz_NlIZ[BYMUJ:Ic9j=0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1798353438
+Z5 8../src/aksa_cnn_rom.v
+Z6 F../src/aksa_cnn_rom.v
+!i122 1
+L0 3243 9
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1798379263.000000
+!s107 ../src/tb_aksa_cnn_meteran.v|../src/aksa_vektor_uji.v|../src/aksa_cnn_rom.v|../src/aksa_cnn_meteran.v|
+Z9 !s90 ../src/aksa_cnn_meteran.v|../src/aksa_cnn_rom.v|../src/aksa_vektor_uji.v|../src/tb_aksa_cnn_meteran.v|
+!i113 1
+Z10 tCvgOpt 0
+vaksa_cnn_meteran
+R1
+!i10b 1
+!s100 eKADmjo<VjG?nb6@X5:?O1
+R2
+I:M24FhB:l`mH3`[=1g5We0
+R3
+R0
+R4
+8../src/aksa_cnn_meteran.v
+F../src/aksa_cnn_meteran.v
+!i122 1
+L0 13 184
+R7
+r1
+!s85 0
+31
+R8
+Z11 !s107 ../src/tb_aksa_cnn_meteran.v|../src/aksa_vektor_uji.v|../src/aksa_cnn_rom.v|../src/aksa_cnn_meteran.v|
+R9
+!i113 1
+R10
+vaksa_rom_bias_conv
+R1
+!i10b 1
+!s100 KF5=S@[iU4iHHJB8];A492
+R2
+I:0Ao<Z7J:=2>48So61?X<2
+R3
+R0
+R4
+R5
+R6
+!i122 1
+L0 3199 42
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vaksa_rom_conv
+R1
+!i10b 1
+!s100 GNUIiz`@X4E_7GWiMNb<71
+R2
+IH<e9RS<3G7mMZ4IiPS^NM2
+R3
+R0
+R4
+R5
+R6
+!i122 1
+L0 9 298
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vaksa_rom_fc
+R1
+!i10b 1
+!s100 39o@`hTUU<d:kXOl=>m;J0
+R2
+IK6aT`5@fEE]jik;=7TofK2
+R3
+R0
+R4
+R5
+R6
+!i122 1
+L0 308 2890
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vaksa_vektor_uji
+R1
+!i10b 1
+!s100 7KcZT8hmY=><GonB6;F>=0
+R2
+IWf=lkjjV[[ZSo]HE7:1>X0
+R3
+R0
+R4
+8../src/aksa_vektor_uji.v
+F../src/aksa_vektor_uji.v
+!i122 1
+L0 9 190
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10
+vtb_aksa_cnn_meteran
+R1
+!i10b 1
+!s100 :2[9mI01A5QPk[O3k9iQ?3
+R2
+I][6hCzJmDT<SzfIddZcij1
+R3
+R0
+R4
+8../src/tb_aksa_cnn_meteran.v
+F../src/tb_aksa_cnn_meteran.v
+!i122 1
+L0 8 124
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 1
+R10

@@ -1,0 +1,48 @@
+# vsim -c -l transcript_modelsim.txt work.tb_aksa_cnn_meteran -do "onbreak {quit -f}; run -all; quit -f" 
+# Start time: 20:47:44 on Dec 27,2026
+# Loading work.tb_aksa_cnn_meteran
+# Loading work.aksa_cnn_meteran
+# Loading work.aksa_cnn_konstanta
+# Loading work.aksa_rom_conv
+# Loading work.aksa_rom_fc
+# Loading work.aksa_rom_bias_conv
+# Loading work.aksa_vektor_uji
+# onbreak {quit -f}
+#  Warning: onbreak command for use within macro
+#  run -all
+# ==============================================
+#  Testbench aksa_cnn_meteran oleh Aksama Widi Nugraha - 101032400164
+# ==============================================
+# [PASS] Reset (rst_n = 0)
+#   foto 0: label asli = 4, tebakan CNN = 4
+#   foto 1: label asli = 0, tebakan CNN = 0
+#   foto 2: label asli = 2, tebakan CNN = 2
+#   foto 3: label asli = 9, tebakan CNN = 9
+#   foto 4: label asli = 7, tebakan CNN = 2
+#   foto 5: label asli = 2, tebakan CNN = 2
+#   foto 6: label asli = 7, tebakan CNN = 7
+#   foto 7: label asli = 6, tebakan CNN = 8
+#   foto 8: label asli = 8, tebakan CNN = 8
+#   foto 9: label asli = 5, tebakan CNN = 5
+#   ... 30 dari 181 foto selesai
+#   ... 60 dari 181 foto selesai
+#   ... 90 dari 181 foto selesai
+#   ... 120 dari 181 foto selesai
+#   ... 150 dari 181 foto selesai
+#   ... 180 dari 181 foto selesai
+#   waktu hitung per foto = 19019 clock
+# [PASS] Semua foto uji sama dengan Python
+# [PASS] px_valid terputus-putus
+# [PASS] Reset di tengah proses
+# [PASS] Piksel saat sibuk diabaikan
+# ----------------------------------------------
+#  Akurasi terhadap label asli: 153 dari 181 foto
+#  HASIL AKHIR: PASS  (Verilog = Python, 0 error)
+# ==============================================
+# ** Note: $stop    : ../src/tb_aksa_cnn_meteran.v(129)
+#    Time: 37038130 ns  Iteration: 1  Instance: /tb_aksa_cnn_meteran
+# Break in Module tb_aksa_cnn_meteran at ../src/tb_aksa_cnn_meteran.v line 129
+# Stopped at ../src/tb_aksa_cnn_meteran.v line 129
+#  quit -f
+# End time: 20:47:57 on Dec 27,2026, Elapsed time: 0:00:13
+# Errors: 0, Warnings: 0

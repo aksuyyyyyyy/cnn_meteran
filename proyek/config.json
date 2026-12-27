@@ -1,0 +1,7 @@
+{
+    "DESIGN_NAME": "aksa_cnn_meteran",
+    "VERILOG_FILES": ["dir::src/aksa_cnn_meteran.v", "dir::src/aksa_cnn_rom.v"],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10,
+    "FP_CORE_UTIL": 40
+}
