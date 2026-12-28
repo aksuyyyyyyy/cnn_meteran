@@ -106,8 +106,8 @@ module aksa_cnn_meteran (
                 S_LOAD: if (ambil) begin
                     digit_valid <= 1'b0;
                     n_px        <= n_px + 6'd1;
-                    if (di_tepi)   sum_tepi   <= sum_tepi   + px_data;
-                    if (di_tengah) sum_tengah <= sum_tengah + px_data;
+                    if (di_tepi)   sum_tepi   <= sum_tepi   + {4'b0, px_data};
+                    if (di_tengah) sum_tengah <= sum_tengah + {5'b0, px_data};
                     if (n_px == 6'd63) state <= S_INIT;
                 end
 
@@ -132,7 +132,7 @@ module aksa_cnn_meteran (
                             kc <= kc + 2'd1;
                     end
                     if (step == 4'd1) acc <= b_conv;
-                    else if (v2)      acc <= acc + hasil_kali;
+                    else if (v2)      acc <= acc + {{4{hasil_kali[16]}}, hasil_kali};
                     if (step == 4'd11) begin
                         step <= 4'd0;
                         state <= S_POOL;
@@ -149,7 +149,7 @@ module aksa_cnn_meteran (
                 S_FC: begin
                     step <= step + 4'd1;
                     if (step < 4'd10) a_fc <= a_fc + 12'd1;
-                    if (v2) skor <= {depan + hasil_kali, skor[259:26]};
+                    if (v2) skor <= {depan + {{9{hasil_kali[16]}}, hasil_kali}, skor[259:26]};
                     if (step == 4'd12) begin
                         step <= 4'd0;
                         state <= S_NEXT;
