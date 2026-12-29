@@ -1,24 +1,27 @@
 // ============================================================
-// Modul      : aksa_top_de0cv
-// Deskripsi  : Wrapper FPGA untuk board Terasic DE0-CV
-//              (Cyclone V 5CEBA4F23C7). Core tidak diubah.
+// Modul      : aksa_top_de1soc
+// Deskripsi  : Wrapper FPGA untuk board Terasic DE1-SoC
+//              (Cyclone V SoC 5CSEMA5F31C6) dan emulator DESim.
+//              Core tidak diubah.
 // Pemakaian  : pilih citra 0-9 dengan SW[3:0], tekan KEY[0].
+//              KEY[3] = reset.
 //              HEX0 = hasil CNN, HEX1 = label asli, HEX5 = nomor citra
 //              LEDR[0] = hasil siap, LEDR[1] = sedang menghitung,
 //              LEDR[9] = hasil sama dengan label asli
 // ============================================================
-module aksa_top_de0cv (
+module aksa_top_de1soc (
     input  wire       CLOCK_50,
-    input  wire       RESET_N,
     input  wire [3:0] KEY,        // aktif rendah
     input  wire [9:0] SW,
     output wire [9:0] LEDR,
     output wire [6:0] HEX0, HEX1, HEX2, HEX3, HEX4, HEX5
 );
-    // Reset: aktif seketika, dilepas sinkron dengan clock
-    reg [1:0] rst_ff;
-    always @(posedge CLOCK_50 or negedge RESET_N)
-        if (!RESET_N) rst_ff <= 2'b00;
+    // Reset dari KEY[3]: aktif seketika, dilepas sinkron dengan clock.
+    // Nilai awal 0 membuat rangkaian langsung ter-reset saat dinyalakan.
+    wire      reset_n = KEY[3];
+    reg [1:0] rst_ff  = 2'b00;
+    always @(posedge CLOCK_50 or negedge reset_n)
+        if (!reset_n) rst_ff <= 2'b00;
         else          rst_ff <= {rst_ff[0], 1'b1};
     wire rst_n = rst_ff[1];
 

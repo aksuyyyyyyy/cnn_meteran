@@ -1,9 +1,9 @@
-# Waveform wrapper di jendela ModelSim. Jalankan dari folder fpga:  vsim -do lihat_waveform.do
+# Waveform wrapper di jendela ModelSim. Jalankan dari folder fpga_de1soc:  vsim -do lihat_waveform.do
 vlib work
-vlog -quiet ../src/aksa_cnn_meteran.v ../src/aksa_cnn_rom.v aksa_citra_demo.v aksa_top_de0cv.v tb_top_de0cv.v
-vsim -onfinish stop work.tb_top_de0cv
+vlog -quiet ../src/aksa_cnn_meteran.v ../src/aksa_cnn_rom.v aksa_citra_demo.v aksa_top_de1soc.v tb_top_de1soc.v
+vsim -onfinish stop work.tb_top_de1soc
 add wave -label CLOCK_50 clk
-add wave -label RESET_N rst_n
+add wave -label KEY3_reset rst_n
 add wave -label KEY0 {key[0]}
 add wave -label SW -radix unsigned {sw[3:0]}
 add wave -label LEDR0_siap {led[0]}
