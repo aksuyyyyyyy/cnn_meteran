@@ -1,4 +1,4 @@
-# LibreLane: aksa_cnn_meteran
+# LibreLane
 
 LibreLane 3.0.17, PDK SKY130 (sky130_fd_sc_hd), FP_CORE_UTIL 25.
 
@@ -11,9 +11,3 @@ LibreLane 3.0.17, PDK SKY130 (sky130_fd_sc_hd), FP_CORE_UTIL 25.
 | DRC / LVS | 0 / cocok | 0 / cocok |
 | Net melanggar antena | 2 | 0 |
 | Pelanggaran max slew / max cap | 3300 / 22 | 1425 / 57 |
-
-Isi tiap folder: `config.json`, `src/`, dan `runs/` berisi log, laporan, serta hasil akhir (`final/gds`, `final/metrics.csv`).
-Berkas antara yang besar (odb, spef, sdf, def) tidak disertakan. Jalankan ulang untuk membuatnya:
-
-    cd ~/librelane && nix-shell
-    librelane config.json
