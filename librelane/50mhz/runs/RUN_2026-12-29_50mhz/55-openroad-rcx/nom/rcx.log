@@ -1,0 +1,43 @@
+Reading technology LEF file at '/home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef'…
+[INFO ODB-0227] LEF file: /home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef, created 14 layers, 25 vias
+Reading cell LEF file at '/home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef'…
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef at line 2.
+
+[INFO ODB-0227] LEF file: /home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef, created 8 library cells
+Reading cell LEF file at '/home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef'…
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef at line 2.
+
+[INFO ODB-0227] LEF file: /home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef, created 437 library cells
+[INFO ODB-0127] Reading DEF file: /home/aksam/cnn_50mhz/runs/C/54-odb-cellfrequencytables/aksa_cnn_meteran.def
+[INFO ODB-0128] Design: aksa_cnn_meteran
+[INFO ODB-0130]     Created 19 pins.
+[INFO ODB-0131]     Created 72532 components and 314520 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 281228 connections.
+[INFO ODB-0133]     Created 9742 nets and 33229 connections.
+[INFO ODB-0134] Finished DEF file: /home/aksam/cnn_50mhz/runs/C/54-odb-cellfrequencytables/aksa_cnn_meteran.def
+Using RCX ruleset '/home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/rules.openrcx.sky130A.nom.calibre'…
+[INFO RCX-0431] Defined process_corner CURRENT_CORNER with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner CURRENT_CORNER
++ extract_parasitics  -ext_model_file /home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/rules.openrcx.sky130A.nom.calibre -lef_res
+[INFO RCX-0435] Reading extraction model file /home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/rules.openrcx.sky130A.nom.calibre ...
+[INFO RCX-0436] RC segment generation aksa_cnn_meteran (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 47237 rc segments
+[INFO RCX-0439] Coupling Cap extraction aksa_cnn_meteran ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 51% of 109792 wires extracted
+[INFO RCX-0442] 100% of 109792 wires extracted
+[INFO RCX-0045] Extract 9742 nets, 56979 rsegs, 56979 caps, 149306 ccs
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                             57581  202892.09
+  Tap cell                               4450    5567.84
+  Antenna cell                            707    1769.20
+  Standard cell                          9794  100900.52
+  Total                                 72532  311129.65
+Writing extracted parasitics to '/home/aksam/cnn_50mhz/runs/C/55-openroad-rcx/nom/aksa_cnn_meteran.nom.spef'…
+[INFO RCX-0443] 9742 nets finished

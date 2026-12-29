@@ -1,0 +1,122 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/aksam/latihan_cnn/runs/RUN_2026-12-29_02-27-37/21-openroad-generatepdn/aksa_cnn_meteran.odb'…
+Reading design constraints file at '/nix/store/jlrdxc9hwfsh62jpcg5zxi3618lsyc5h-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 2.0
+[INFO] Setting input delay to: 2.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
++ global_placement -density 0.368842 -skip_io -pad_right 0 -pad_left 0 -init_wirelength_coef 0.25
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  5.520 10.880 ) ( 546.020 549.440 ) um
+[INFO GPL-0036] Movable instances area:      73127.635 um^2
+[INFO GPL-0037] Total instances area:        79743.981 um^2
+[INFO GPL-0035] Pin density area adjust:     10813.548 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:             10969
+[INFO GPL-0007] Movable instances:                6473
+[INFO GPL-0008] Fixed instances:                  4496
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                   6484
+[INFO GPL-0011] Number of pins:                  25943
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 551.880 562.600 ) um
+[INFO GPL-0013] Core BBox: (  5.520 10.880 ) ( 546.020 549.440 ) um
+[INFO GPL-0016] Core area:                  291091.680 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                291091.680 um^2
+[INFO GPL-0017] Fixed instances area:         6616.346 um^2
+[INFO GPL-0018] Movable instances area:      83941.183 um^2
+[INFO GPL-0019] Utilization:                    29.507 %
+[INFO GPL-0020] Standard cells area:         83941.183 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 6473	Region center = 0
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.3688
+[INFO GPL-0024] Movable insts average area:     12.968 um^2
+[INFO GPL-0025] Ideal bin area:                 35.158 um^2
+[INFO GPL-0026] Ideal bin count:                  8279
+[INFO GPL-0027] Total bin area:             291091.680 um^2
+[INFO GPL-0028] Bin count (X, Y):          64 ,     64
+[INFO GPL-0029] Bin size (W * H):       8.445 *  8.415 um
+[INFO GPL-0030] Number of bins:                   4096
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9986 |  1.847047e+04 |   +0.00% |  1.20e-15 |      
+       10 |   0.9974 |  1.189288e+04 |  -35.61% |  1.96e-15 |      
+       20 |   0.9974 |  1.174860e+04 |   -1.21% |  3.19e-15 |      
+       30 |   0.9974 |  1.172067e+04 |   -0.24% |  5.20e-15 |      
+       40 |   0.9974 |  1.172389e+04 |   +0.03% |  8.48e-15 |      
+       50 |   0.9974 |  1.172217e+04 |   -0.01% |  1.38e-14 |      
+       60 |   0.9974 |  1.171117e+04 |   -0.09% |  2.25e-14 |      
+       70 |   0.9974 |  1.170435e+04 |   -0.06% |  3.66e-14 |      
+       80 |   0.9974 |  1.170594e+04 |   +0.01% |  5.97e-14 |      
+       90 |   0.9974 |  1.171802e+04 |   +0.10% |  9.72e-14 |      
+      100 |   0.9974 |  1.178365e+04 |   +0.56% |  1.58e-13 |      
+      110 |   0.9949 |  1.206107e+04 |   +2.35% |  2.58e-13 |      
+      120 |   0.9928 |  1.284406e+04 |   +6.49% |  4.20e-13 |      
+      130 |   0.9895 |  1.425671e+04 |  +11.00% |  6.84e-13 |      
+      140 |   0.9860 |  1.632692e+04 |  +14.52% |  1.11e-12 |      
+      150 |   0.9800 |  1.897918e+04 |  +16.24% |  1.81e-12 |      
+      160 |   0.9744 |  2.251370e+04 |  +18.62% |  2.95e-12 |      
+      170 |   0.9620 |  2.684977e+04 |  +19.26% |  4.81e-12 |      
+      180 |   0.9500 |  3.182167e+04 |  +18.52% |  7.83e-12 |      
+      190 |   0.9346 |  3.944308e+04 |  +23.95% |  1.27e-11 |      
+      200 |   0.9182 |  5.126328e+04 |  +29.97% |  2.07e-11 |      
+      210 |   0.8972 |  6.201757e+04 |  +20.98% |  3.37e-11 |      
+      220 |   0.8721 |  7.295264e+04 |  +17.63% |  5.49e-11 |      
+      230 |   0.8425 |  8.356793e+04 |  +14.55% |  8.93e-11 |      
+      240 |   0.8084 |  9.475413e+04 |  +13.39% |  1.45e-10 |      
+      250 |   0.7739 |  1.060625e+05 |  +11.93% |  2.36e-10 |      
+      260 |   0.7393 |  1.184152e+05 |  +11.65% |  3.84e-10 |      
+      270 |   0.7031 |  1.310704e+05 |  +10.69% |  6.25e-10 |      
+      280 |   0.6634 |  1.451048e+05 |  +10.71% |  1.02e-09 |      
+      290 |   0.6214 |  1.600461e+05 |  +10.30% |  1.65e-09 |      
+      300 |   0.5798 |  1.747691e+05 |   +9.20% |  2.69e-09 |      
+      310 |   0.5340 |  1.900573e+05 |   +8.75% |  4.37e-09 |      
+      320 |   0.4797 |  2.071373e+05 |   +8.99% |  7.11e-09 |      
+      330 |   0.4177 |  2.286012e+05 |  +10.36% |  1.16e-08 |      
+      340 |   0.3568 |  2.500383e+05 |   +9.38% |  1.88e-08 |      
+      350 |   0.3104 |  2.632414e+05 |   +5.28% |  2.85e-08 |      
+      360 |   0.2630 |  2.723037e+05 |   +3.44% |  4.19e-08 |      
+      370 |   0.2290 |  2.796124e+05 |   +2.68% |  6.17e-08 |      
+      380 |   0.1976 |  2.851288e+05 |   +1.97% |  9.09e-08 |      
+      390 |   0.1709 |  2.888512e+05 |   +1.31% |  1.34e-07 |      
+      400 |   0.1476 |  2.917121e+05 |   +0.99% |  1.97e-07 |      
+      410 |   0.1247 |  2.938411e+05 |   +0.73% |  2.90e-07 |      
+      420 |   0.1057 |  2.954636e+05 |   +0.55% |  4.28e-07 |      
+      424 |   0.0995 |  2.960662e+05 |          |  5.19e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 424
+[INFO GPL-1002] Placed Cell Area            83941.1828
+[INFO GPL-1003] Available Free Area         284475.3344
+[INFO GPL-1004] Minimum Feasible Density        0.3000 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.3279
+[INFO GPL-1008]     - For 80% usage of free space: 0.3688
+[INFO GPL-1009]     - For 50% usage of free space: 0.5901
+[INFO GPL-1014] Final placement area: 83941.18 (+0.00%)
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               396    1486.43
+  Tap cell                               4100    5129.92
+  Inverter                                119     446.68
+  Sequential cell                         979   23000.81
+  Multi-Input combinational cell         5375   49680.15
+  Total                                 10969   79743.98
+Writing OpenROAD database to '/home/aksam/latihan_cnn/runs/RUN_2026-12-29_02-27-37/24-openroad-globalplacementskipio/aksa_cnn_meteran.odb'…
+Writing netlist to '/home/aksam/latihan_cnn/runs/RUN_2026-12-29_02-27-37/24-openroad-globalplacementskipio/aksa_cnn_meteran.nl.v'…
+Writing powered netlist to '/home/aksam/latihan_cnn/runs/RUN_2026-12-29_02-27-37/24-openroad-globalplacementskipio/aksa_cnn_meteran.pnl.v'…
+Writing layout to '/home/aksam/latihan_cnn/runs/RUN_2026-12-29_02-27-37/24-openroad-globalplacementskipio/aksa_cnn_meteran.def'…
+Writing timing constraints to '/home/aksam/latihan_cnn/runs/RUN_2026-12-29_02-27-37/24-openroad-globalplacementskipio/aksa_cnn_meteran.sdc'…

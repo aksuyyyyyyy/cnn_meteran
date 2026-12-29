@@ -1,0 +1,47 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/aksam/cnn_50mhz/runs/C/41-openroad-repairdesignpostgrt/aksa_cnn_meteran.odb'…
+Reading design constraints file at '/nix/store/jlrdxc9hwfsh62jpcg5zxi3618lsyc5h-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4.0
+[INFO] Setting input delay to: 4.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
++ repair_antennas sky130_fd_sc_hd__diode_2 -iterations 10 -ratio_margin 20
+[INFO GRT-0012] Found 453 antenna violations.
+[INFO GRT-0302] Inserted 664 jumpers for 412 nets.
+[INFO GRT-0012] Found 151 antenna violations.
+[WARNING GRT-0243] Unable to repair antennas on net with diodes.
+[INFO GRT-0015] Inserted 361 diodes.
+[INFO GRT-0012] Found 98 antenna violations.
+[INFO GRT-0302] Inserted 115 jumpers for 93 nets.
+[INFO GRT-0012] Found 12 antenna violations.
+[WARNING GRT-0243] Unable to repair antennas on net with diodes.
+[INFO GRT-0015] Inserted 21 diodes.
+[INFO GRT-0012] Found 11 antenna violations.
+[INFO GRT-0302] Inserted 15 jumpers for 10 nets.
+[INFO GRT-0012] Found 2 antenna violations.
+[INFO GRT-0015] Inserted 2 diodes.
+[INFO GRT-0012] Found 1 antenna violations.
+[INFO GRT-0302] Inserted 1 jumpers for 1 nets.
+[INFO GRT-0012] Found 0 antenna violations.
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 1536 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               410    1538.98
+  Tap cell                               4450    5567.84
+  Antenna cell                            384     960.92
+  Buffer                                 1207    5619.14
+  Clock buffer                            167    2327.23
+  Timing Repair Buffer                   1930   17898.42
+  Inverter                                119     446.68
+  Clock inverter                           17     203.95
+  Sequential cell                         979   23000.81
+  Multi-Input combinational cell         5375   51404.30
+  Total                                 15038  108968.26
+Writing OpenROAD database to '/home/aksam/cnn_50mhz/runs/C/43-openroad-repairantennas/1-openroad-diodeinsertion/aksa_cnn_meteran.odb'…
+Writing layout to '/home/aksam/cnn_50mhz/runs/C/43-openroad-repairantennas/1-openroad-diodeinsertion/aksa_cnn_meteran.def'…

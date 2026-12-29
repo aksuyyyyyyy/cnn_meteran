@@ -1,0 +1,547 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/aksam/latihan_cnn/runs/RUN_2026-12-29_02-27-37/44-openroad-detailedrouting/aksa_cnn_meteran.odb'…
+Reading design constraints file at '/nix/store/jlrdxc9hwfsh62jpcg5zxi3618lsyc5h-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 2.0
+[INFO] Setting input delay to: 2.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
+%OL_CREATE_REPORT /home/aksam/latihan_cnn/runs/RUN_2026-12-29_02-27-37/46-openroad-checkantennas-1/reports/antenna.rpt
+Net: _02940_
+  Pin:   _07514_/B1 (sky130_fd_sc_hd__o22a_2)
+    Layer: mcon
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met1
+      Partial area ratio:    2.77
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    2.77
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   13.56
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   13.56
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met2
+      Partial area ratio:    8.98
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   11.75
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   44.32
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   57.88
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via2
+      Partial area ratio:    0.08
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.29
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met3
+      Partial area ratio:   75.51
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   87.26
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  403.64
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  461.52
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via3
+      Partial area ratio:    0.08
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.37
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met4
+      Partial area ratio:   19.50
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:  106.76
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  104.47
+      Required ratio: 2778.20 (Side area) 
+      Cumulative area ratio:  565.99
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _08437_/A2 (sky130_fd_sc_hd__o221a_2)
+    Layer: mcon
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met1
+      Partial area ratio:    0.34
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.34
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.64
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.64
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met2
+      Partial area ratio:   38.72
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   39.05
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  192.42
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  194.06
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via2
+      Partial area ratio:    0.16
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.37
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met3
+      Partial area ratio:    9.70
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   48.76
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   53.62
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  247.69
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via3
+      Partial area ratio:    0.16
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.53
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met4
+      Partial area ratio:   19.50
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   68.25
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  104.47
+      Required ratio: 2778.20 (Side area) 
+      Cumulative area ratio:  352.16
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _08607_/B1 (sky130_fd_sc_hd__o22a_2)
+    Layer: mcon
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met1
+      Partial area ratio:    1.16
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    1.16
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    5.50
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    5.50
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met2
+      Partial area ratio:   16.41
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   17.58
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   80.95
+      Required ratio: 2778.20 (Side area) 
+      Cumulative area ratio:   86.45
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via2
+      Partial area ratio:    0.16
+      Required ratio:   22.04 (Gate area) 
+      Cumulative area ratio:    0.37
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met3
+      Partial area ratio:   47.62
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   65.19
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  255.84
+      Required ratio: 2778.20 (Side area) 
+      Cumulative area ratio:  342.28
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via3
+      Partial area ratio:    0.16
+      Required ratio:   22.04 (Gate area) 
+      Cumulative area ratio:    0.53
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met4
+      Partial area ratio:   19.50
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   84.69
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  104.47
+      Required ratio: 2778.20 (Side area) 
+      Cumulative area ratio:  446.75
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _08680_/B1 (sky130_fd_sc_hd__a21o_2)
+    Layer: mcon
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met1
+      Partial area ratio:    0.69
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.69
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    3.15
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    3.15
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met2
+      Partial area ratio:    8.98
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    9.67
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   44.32
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   47.47
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via2
+      Partial area ratio:    0.08
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.29
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met3
+      Partial area ratio:   75.51
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   85.17
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  403.64
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  451.11
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via3
+      Partial area ratio:    0.08
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.37
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met4
+      Partial area ratio:   19.50
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:  104.67
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  104.47
+      Required ratio: 2778.20 (Side area) 
+      Cumulative area ratio:  555.58
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+
+Net: net284
+  Pin:   _08155_/A1 (sky130_fd_sc_hd__a211o_2)
+    Layer: mcon
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met1
+      Partial area ratio:    1.16
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    1.16
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    5.50
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    5.50
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met2
+      Partial area ratio:   82.09
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   83.25
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  409.11
+      Required ratio:  400.00 (Side area) (VIOLATED)
+      Cumulative area ratio:  414.61
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via2
+      Partial area ratio:    0.32
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.53
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met3
+      Partial area ratio:    2.35
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   85.60
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   16.23
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:  430.84
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via3
+      Partial area ratio:    0.32
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.85
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met4
+      Partial area ratio:   10.34
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   95.94
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   56.08
+      Required ratio: 2918.08 (Side area) 
+      Cumulative area ratio:  486.92
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _08357_/B1 (sky130_fd_sc_hd__o211a_2)
+    Layer: mcon
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met1
+      Partial area ratio:    0.38
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.38
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.74
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.74
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met2
+      Partial area ratio:   15.97
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   16.35
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   79.28
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   81.02
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via2
+      Partial area ratio:    0.08
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.29
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met3
+      Partial area ratio:    0.52
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   16.87
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    3.68
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   84.71
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via3
+      Partial area ratio:    0.08
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.37
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met4
+      Partial area ratio:   10.34
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   27.21
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   56.08
+      Required ratio: 2918.08 (Side area) 
+      Cumulative area ratio:  140.79
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _08379_/C1 (sky130_fd_sc_hd__o211a_2)
+    Layer: mcon
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met1
+      Partial area ratio:    2.44
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    2.44
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   11.71
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   11.71
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via
+      Partial area ratio:    0.18
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.30
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met2
+      Partial area ratio:   15.97
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   18.41
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   79.28
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   90.99
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via2
+      Partial area ratio:    0.08
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.38
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met3
+      Partial area ratio:    0.52
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   18.93
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    3.68
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:   94.68
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via3
+      Partial area ratio:    0.08
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.46
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met4
+      Partial area ratio:   10.34
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   29.27
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   56.08
+      Required ratio: 2918.08 (Side area) 
+      Cumulative area ratio:  150.76
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+  Pin:   _08577_/A1 (sky130_fd_sc_hd__a211o_2)
+    Layer: mcon
+      Partial area ratio:    0.12
+      Required ratio:    3.00 (Gate area) 
+      Cumulative area ratio:    0.12
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met1
+      Partial area ratio:    0.34
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:    0.34
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    1.64
+      Required ratio:  400.00 (Side area) 
+      Cumulative area ratio:    1.64
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via
+      Partial area ratio:    0.09
+      Required ratio:    6.00 (Gate area) 
+      Cumulative area ratio:    0.21
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met2
+      Partial area ratio:   29.58
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   29.92
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:  145.30
+      Required ratio: 2918.08 (Side area) 
+      Cumulative area ratio:  146.94
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via2
+      Partial area ratio:    0.16
+      Required ratio:   34.63 (Gate area) 
+      Cumulative area ratio:    0.37
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met3
+      Partial area ratio:    1.34
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   31.26
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:    9.02
+      Required ratio: 2918.08 (Side area) 
+      Cumulative area ratio:  155.96
+      Required ratio:    0.00 (Cumulative side area) 
+
+    Layer: via3
+      Partial area ratio:    0.16
+      Required ratio:   34.63 (Gate area) 
+      Cumulative area ratio:    0.53
+      Required ratio:    0.00 (Cumulative area) 
+
+    Layer: met4
+      Partial area ratio:   10.34
+      Required ratio:    0.00 (Gate area) 
+      Cumulative area ratio:   41.59
+      Required ratio:    0.00 (Cumulative area) 
+      Partial area ratio:   56.08
+      Required ratio: 2918.08 (Side area) 
+      Cumulative area ratio:  212.04
+      Required ratio:    0.00 (Cumulative side area) 
+
+
+
+[INFO ANT-0002] Found 2 net violations.
+[INFO ANT-0001] Found 3 pin violations.
+%OL_END_REPORT

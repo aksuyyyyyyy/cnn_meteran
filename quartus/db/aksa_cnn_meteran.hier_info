@@ -462,12 +462,12 @@ px_data[7] => Add3.IN5
 px_data[7] => Add4.IN6
 px_data[7] => img.data_a[7].DATAIN
 px_data[7] => img.DATAIN7
-px_ready <= px_ready.DB_MAX_OUTPUT_PORT_TYPE
-digit[0] <= digit[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
-digit[1] <= digit[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
-digit[2] <= digit[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
-digit[3] <= digit[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
-digit_valid <= digit_valid~reg0.DB_MAX_OUTPUT_PORT_TYPE
+px_ready << px_ready.DB_MAX_OUTPUT_PORT_TYPE
+digit[0] << digit[0]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+digit[1] << digit[1]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+digit[2] << digit[2]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+digit[3] << digit[3]~reg0.DB_MAX_OUTPUT_PORT_TYPE
+digit_valid << digit_valid~reg0.DB_MAX_OUTPUT_PORT_TYPE
 
 
 |aksa_cnn_meteran|aksa_cnn_konstanta:u_konst

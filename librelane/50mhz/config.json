@@ -1,0 +1,21 @@
+{
+    "DESIGN_NAME": "aksa_cnn_meteran",
+    "VERILOG_FILES": [
+        "dir::src/aksa_cnn_meteran.v",
+        "dir::src/aksa_cnn_rom.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20,
+    "FP_CORE_UTIL": 25,
+    "GRT_ANTENNA_REPAIR_ITERS": 10,
+    "GRT_ANTENNA_REPAIR_MARGIN": 20,
+    "DRT_ANTENNA_REPAIR_ITERS": 10,
+    "DRT_ANTENNA_REPAIR_MARGIN": 20,
+    "RUN_POST_GRT_DESIGN_REPAIR": true,
+    "SYNTH_STRATEGY": "AREA 0",
+    "SYNTH_ABC_BUFFERING": true,
+    "DESIGN_REPAIR_MAX_SLEW_PCT": 40,
+    "DESIGN_REPAIR_MAX_CAP_PCT": 40,
+    "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 30,
+    "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 30
+}

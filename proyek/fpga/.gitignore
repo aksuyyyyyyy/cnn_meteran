@@ -1,0 +1,6 @@
+db/
+incremental_db/
+work/
+transcript
+*.wlf
+c5_pin_model_dump.txt

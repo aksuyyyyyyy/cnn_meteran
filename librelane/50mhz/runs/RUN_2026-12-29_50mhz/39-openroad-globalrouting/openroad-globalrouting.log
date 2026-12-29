@@ -1,0 +1,88 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/aksam/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/aksam/cnn_50mhz/runs/C/37-openroad-resizertimingpostcts/aksa_cnn_meteran.odb'…
+Reading design constraints file at '/nix/store/jlrdxc9hwfsh62jpcg5zxi3618lsyc5h-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4.0
+[INFO] Setting input delay to: 4.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to met1. 
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to met5. 
++ global_route -congestion_iterations 50 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 15203
+[INFO GRT-0019] Found 122 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 14
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      98633         65565          33.53%
+met2       Vertical        99982         66519          33.47%
+met3       Horizontal      68225         46832          31.36%
+met4       Vertical        49910         29981          39.93%
+met5       Horizontal      12960          6642          48.75%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0102] Start extra iteration 1/50
+[INFO GRT-0102] Start extra iteration 2/50
+[INFO GRT-0102] Start extra iteration 3/50
+[INFO GRT-0102] Start extra iteration 4/50
+[INFO GRT-0102] Start extra iteration 5/50
+[INFO GRT-0102] Start extra iteration 6/50
+[INFO GRT-0102] Start extra iteration 7/50
+[INFO GRT-0197] Via related to pin nodes: 60787
+[INFO GRT-0198] Via related Steiner nodes: 2469
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 84801
+[INFO GRT-0112] Final usage 3D: 383640
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             65565         42799           65.28%             0 /  0 /  0
+met2             66519         47210           70.97%             0 /  0 /  0
+met3             46832         22180           47.36%             0 /  0 /  0
+met4             29981         15518           51.76%             0 /  0 /  0
+met5              6642          1530           23.04%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           215539        129237           59.96%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 1111072 um
+[INFO GRT-0014] Routed nets: 9742
+[INFO GRT-0303] Global routing runtime = 00:00:05
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               410    1538.98
+  Tap cell                               4450    5567.84
+  Buffer                                 1207    5619.14
+  Clock buffer                            167    2327.23
+  Timing Repair Buffer                   1930   17909.68
+  Inverter                                119     446.68
+  Clock inverter                           17     203.95
+  Sequential cell                         979   23000.81
+  Multi-Input combinational cell         5375   51404.30
+  Total                                 14654  108018.60
+Writing OpenROAD database to '/home/aksam/cnn_50mhz/runs/C/39-openroad-globalrouting/aksa_cnn_meteran.odb'…
+Writing layout to '/home/aksam/cnn_50mhz/runs/C/39-openroad-globalrouting/aksa_cnn_meteran.def'…

@@ -1,0 +1,287 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO aksa_cnn_meteran
+  CLASS BLOCK ;
+  FOREIGN aksa_cnn_meteran ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 569.240 BY 579.960 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 24.340 10.640 25.940 568.720 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 177.940 10.640 179.540 568.720 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 331.540 10.640 333.140 568.720 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 485.140 10.640 486.740 568.720 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 30.030 563.500 31.630 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 183.210 563.500 184.810 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 336.390 563.500 337.990 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 489.570 563.500 491.170 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 21.040 10.640 22.640 568.720 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 174.640 10.640 176.240 568.720 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 328.240 10.640 329.840 568.720 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 481.840 10.640 483.440 568.720 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 26.730 563.500 28.330 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 179.910 563.500 181.510 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 333.090 563.500 334.690 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 486.270 563.500 487.870 ;
+    END
+  END VPWR
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 549.480 0.600 550.080 ;
+    END
+  END clk
+  PIN digit[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 231.930 579.680 232.210 579.960 ;
+    END
+  END digit[0]
+  PIN digit[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 219.050 579.680 219.330 579.960 ;
+    END
+  END digit[1]
+  PIN digit[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 217.210 579.680 217.490 579.960 ;
+    END
+  END digit[2]
+  PIN digit[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 223.650 579.680 223.930 579.960 ;
+    END
+  END digit[3]
+  PIN digit_valid
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 269.650 579.680 269.930 579.960 ;
+    END
+  END digit_valid
+  PIN px_data[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.159000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 167.320 0.600 167.920 ;
+    END
+  END px_data[0]
+  PIN px_data[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met2 ;
+        RECT 189.610 0.000 189.890 0.280 ;
+    END
+  END px_data[1]
+  PIN px_data[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met2 ;
+        RECT 185.930 0.000 186.210 0.280 ;
+    END
+  END px_data[2]
+  PIN px_data[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met2 ;
+        RECT 151.890 0.000 152.170 0.280 ;
+    END
+  END px_data[3]
+  PIN px_data[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met2 ;
+        RECT 186.850 0.000 187.130 0.280 ;
+    END
+  END px_data[4]
+  PIN px_data[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met2 ;
+        RECT 187.770 0.000 188.050 0.280 ;
+    END
+  END px_data[5]
+  PIN px_data[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met2 ;
+        RECT 220.890 0.000 221.170 0.280 ;
+    END
+  END px_data[6]
+  PIN px_data[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met2 ;
+        RECT 234.690 0.000 234.970 0.280 ;
+    END
+  END px_data[7]
+  PIN px_ready
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 254.010 0.000 254.290 0.280 ;
+    END
+  END px_ready
+  PIN px_valid
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.159000 ;
+    PORT
+      LAYER met2 ;
+        RECT 258.610 0.000 258.890 0.280 ;
+    END
+  END px_valid
+  PIN rst_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.159000 ;
+    PORT
+      LAYER met2 ;
+        RECT 516.210 579.680 516.490 579.960 ;
+    END
+  END rst_n
+  OBS
+      LAYER nwell ;
+        RECT 5.330 10.795 563.690 568.670 ;
+      LAYER li1 ;
+        RECT 5.520 10.795 563.500 568.565 ;
+      LAYER met1 ;
+        RECT 0.530 9.560 563.500 574.900 ;
+      LAYER met2 ;
+        RECT 0.550 579.400 216.930 579.680 ;
+        RECT 217.770 579.400 218.770 579.680 ;
+        RECT 219.610 579.400 223.370 579.680 ;
+        RECT 224.210 579.400 231.650 579.680 ;
+        RECT 232.490 579.400 269.370 579.680 ;
+        RECT 270.210 579.400 515.930 579.680 ;
+        RECT 516.770 579.400 563.400 579.680 ;
+        RECT 0.550 0.560 563.400 579.400 ;
+        RECT 0.550 0.070 151.610 0.560 ;
+        RECT 152.450 0.070 185.650 0.560 ;
+        RECT 186.490 0.070 186.570 0.560 ;
+        RECT 187.410 0.070 187.490 0.560 ;
+        RECT 188.330 0.070 189.330 0.560 ;
+        RECT 190.170 0.070 220.610 0.560 ;
+        RECT 221.450 0.070 234.410 0.560 ;
+        RECT 235.250 0.070 253.730 0.560 ;
+        RECT 254.570 0.070 258.330 0.560 ;
+        RECT 259.170 0.070 563.400 0.560 ;
+      LAYER met3 ;
+        RECT 0.600 550.480 562.515 576.465 ;
+        RECT 1.000 549.080 562.515 550.480 ;
+        RECT 0.600 168.320 562.515 549.080 ;
+        RECT 1.000 166.920 562.515 168.320 ;
+        RECT 0.600 10.715 562.515 166.920 ;
+      LAYER met4 ;
+        RECT 11.335 569.120 557.225 576.890 ;
+        RECT 11.335 12.415 20.640 569.120 ;
+        RECT 23.040 12.415 23.940 569.120 ;
+        RECT 26.340 12.415 174.240 569.120 ;
+        RECT 176.640 12.415 177.540 569.120 ;
+        RECT 179.940 12.415 327.840 569.120 ;
+        RECT 330.240 12.415 331.140 569.120 ;
+        RECT 333.540 12.415 481.440 569.120 ;
+        RECT 483.840 12.415 484.740 569.120 ;
+        RECT 487.140 12.415 557.225 569.120 ;
+      LAYER met5 ;
+        RECT 70.500 492.770 553.260 577.100 ;
+        RECT 70.500 339.590 553.260 484.670 ;
+        RECT 70.500 186.410 553.260 331.490 ;
+        RECT 70.500 33.230 553.260 178.310 ;
+        RECT 70.500 17.900 553.260 25.130 ;
+  END
+END aksa_cnn_meteran
+END LIBRARY
+
