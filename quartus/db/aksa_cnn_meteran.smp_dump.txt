@@ -1,0 +1,10 @@
+
+State Machine - |aksa_cnn_meteran|state
+Name state.S_ARG state.S_NEXT state.S_FC state.S_POOL state.S_CONV state.S_INIT state.S_LOAD 
+state.S_LOAD 0 0 0 0 0 0 0 
+state.S_INIT 0 0 0 0 0 1 1 
+state.S_CONV 0 0 0 0 1 0 1 
+state.S_POOL 0 0 0 1 0 0 1 
+state.S_FC 0 0 1 0 0 0 1 
+state.S_NEXT 0 1 0 0 0 0 1 
+state.S_ARG 1 0 0 0 0 0 1 
