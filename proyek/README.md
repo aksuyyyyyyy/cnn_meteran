@@ -1,7 +1,5 @@
 # CNN INT8 pengenal digit meteran 8x8: aksa_cnn_meteran
 
-**Aksama Widi Nugraha (101032400164)**
-
 Jaringan: Conv 3x3 (32 filter) -> ReLU -> MaxPool 2x2 -> FC 10 -> argmax. Total 3.210 parameter, bobot INT8.
 
 | Isi | Berkas |
